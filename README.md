@@ -1,4 +1,4 @@
-# Welcome to the Term Project
+
 
 # Soil Feature Analysis & Prediction using the International Soil Moisture Network (ISMN)
 
